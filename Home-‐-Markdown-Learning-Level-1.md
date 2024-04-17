@@ -3,10 +3,14 @@
 
 ## Creating Table in Markdown
 
-|column 1 | Column 2 | Column 3 | 
+|Column 1 | Column 2 | Column 3 | 
   --- | ---| --- 
+| | | |
+| | | |
+| | | |
+| | | |
 
-| Guide Type | Description |
+| **Guide** | **Description** |
 --- | ---
 | User Guide  | This provides the information on the tasks that a user perform. |
 | Admin Guide | This provides the information on the tasks that a admin perform. |
