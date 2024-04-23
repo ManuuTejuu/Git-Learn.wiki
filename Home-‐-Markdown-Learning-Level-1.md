@@ -16,3 +16,12 @@
 | Admin Guide | This provides the information on the tasks that a admin perform. |
 | Webhelp | This information is helpful for the online users. |
 | Context Sensitive Help| This is the content thatpops up when user access the information icon on respective application. | 
+
+## IPL 2024 Trend Analysis
+|Team Name | Number of Points on the table | Winning Probability |
+ ---|---|---
+| RR | 12|95%|
+| CSK |10|90%|
+| SRH |08|85%|
+| MI |07|80%|
+| KKR |05|70%|
