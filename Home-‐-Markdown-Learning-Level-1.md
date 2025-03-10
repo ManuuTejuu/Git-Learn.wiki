@@ -71,3 +71,22 @@ For more queries, [Email Me](mailto:manoj.technocrat123@gmail.com)
 To know more, research at [Google](https://www.google.com/)  
 
 <https://www.google.com/>
+  
+[Watch This Video](https://youtu.be/c70yvSD3OwY?si=SKPmyWNiew1BwGIC)  
+
+`This is an Inline code`
+  
+>This is a quotation.
+
+
+<details> 
+<summary> Click expand icon to display the content </summary>  
+
+LaTeX is a document preparation system used for creating high-quality, professional-looking documents, particularly in academic and scientific fields, where it excels at typesetting complex mathematical equations and formatting intricate structures, allowing writers to focus on content rather than manual formatting by using specific commands within a plain text file to control the layout and appearance of the final document. 
+
+</details>    
+
+<!-- This is a comment, you need to focus on content structuring in TOC in a logical way-->  
+
+`Inline code block`   
+``` Hello```  
