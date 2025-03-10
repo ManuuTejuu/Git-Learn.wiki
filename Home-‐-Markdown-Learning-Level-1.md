@@ -25,3 +25,49 @@
 | SRH |08|85%|
 | MI |07|80%|
 | KKR |05|70%|
+
+---
+_Manoj_ *Tejuu*  
+__Manoj__ **Tejuu**  
+asdf
+>**ManuuTejuu**  
+  
+`ManuuTejuu`  
+
+* Manuu  
++ Tejuu  
+- Loved each other  
+
+1.  Manuu  
+1. Tejuu  
+1. Loves each other  
+
+
+|Docyment Type|Description|Example|
+---|---|---
+|*__Concept__*|It provides the conceptual Information|Introdcution or Overview of any topic|  
+
+
+<details>
+  <summary>Click to expand</summary>
+  Work hard to reach your goals.  
+  Work for 14 hours a day!!
+</details>
+
+
+<details>
+<summary> Click to expand </summary>
+ Be Positive at every situation.
+</details>
+
+| IPL Season | Winners | Capitan |
+--- | --- | ---
+| 2010 | CSK | Dhoni |
+| 2011 | DD | Sehwag |
+| 2012 | MI | Rohit |  
+
+For more queries, [Email Me](mailto:manoj.technocrat123@gmail.com)  
+
+To know more, research at [Google](https://www.google.com/)  
+
+<https://www.google.com/>
